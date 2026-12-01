@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "1.11.1",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.11.1/little-ears.apk",
-  "sha256": "5f582cbd2d13c6f9aad6cd48904d52e7255ab97312417c4ba1b3fa61967362dc",
-  "size": 10186045,
-  "notes": "Select all on the Jellyfin import screen; Connect to Jellyfin from the no-server screen"
+  "versionCode": 30,
+  "versionName": "1.11.2",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.11.2/little-ears.apk",
+  "sha256": "fe3692b79c6ab70fcf5cc1dd4e84daa70cd9e945affc78336509c255cac37c48",
+  "size": 10202429,
+  "notes": "Clock and battery at the top in kiosk and pinned mode (can be turned off in Settings)"
 }
