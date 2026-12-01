@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "1.11.0",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.11.0/little-ears.apk",
-  "sha256": "79dc94320c9511a8b622734b081a0a8fe7fca61916cb19d8165b580ed8ac35af",
-  "size": 10186009,
-  "notes": "First release: Little Ears library, self-update, QR setup"
+  "versionCode": 29,
+  "versionName": "1.11.1",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.11.1/little-ears.apk",
+  "sha256": "5f582cbd2d13c6f9aad6cd48904d52e7255ab97312417c4ba1b3fa61967362dc",
+  "size": 10186045,
+  "notes": "Select all on the Jellyfin import screen; Connect to Jellyfin from the no-server screen"
 }
