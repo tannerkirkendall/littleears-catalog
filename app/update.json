@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "1.11.3",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.11.3/little-ears.apk",
-  "sha256": "122f6c9dac117523b48ed62d605b8ddb1cbfea12d8d4a97a24712fd61e4f7d6e",
-  "size": 10206393,
-  "notes": "Kiosk setup page with the QR code in grown-up Settings"
+  "versionCode": 32,
+  "versionName": "1.11.4",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.11.4/little-ears.apk",
+  "sha256": "f331bc541943ed19e5b454d4e125a981f45fcc3305087d91b5b70ba05986b3b6",
+  "size": 10222773,
+  "notes": "Songs on mixed albums show their own picture while playing"
 }
