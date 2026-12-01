@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 13,
+  "version": 14,
   "items": [
     {
       "id": "velveteen-rabbit",
@@ -15,10 +15,10 @@
       "source": "https://archive.org/details/velveteen_rabbit_librivox",
       "cover": "https://archive.org/download/velveteen_rabbit_librivox/Velveteen_Rabbit_1104.jpg",
       "review": {
-        "status": "pending",
-        "by": null,
-        "date": null,
-        "notes": "Needs a full listen before approval."
+        "status": "approved",
+        "by": "tanner",
+        "date": "2026-12-01",
+        "notes": "Approved by the owner."
       },
       "revision": 1,
       "tracks": [
@@ -46,10 +46,10 @@
       "source": "https://archive.org/details/thetaleofpeterrabbitandothers_2008_librivox",
       "cover": "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitotherstories_2008.jpg",
       "review": {
-        "status": "pending",
-        "by": null,
-        "date": null,
-        "notes": "Needs a full listen before approval."
+        "status": "approved",
+        "by": "tanner",
+        "date": "2026-12-01",
+        "notes": "Approved by the owner."
       },
       "revision": 1,
       "tracks": [
@@ -230,10 +230,10 @@
       "source": "https://archive.org/details/aesopforchildren_1308_librivox",
       "cover": "https://archive.org/download/aesopforchildren_1308_librivox/Aesop_Children_1309.jpg",
       "review": {
-        "status": "pending",
-        "by": null,
-        "date": null,
-        "notes": "Needs a full listen before approval."
+        "status": "approved",
+        "by": "tanner",
+        "date": "2026-12-01",
+        "notes": "Approved by the owner."
       },
       "revision": 1,
       "tracks": [
@@ -585,10 +585,10 @@
       "source": "https://archive.org/details/wizardofoz_pc_librivox",
       "cover": "https://archive.org/download/wizardofoz_pc_librivox/Wonderful_Wizard_Oz_Solo_V2_1202.jpg",
       "review": {
-        "status": "pending",
-        "by": null,
-        "date": null,
-        "notes": "Needs a full listen before approval."
+        "status": "approved",
+        "by": "tanner",
+        "date": "2026-12-01",
+        "notes": "Approved by the owner."
       },
       "revision": 1,
       "tracks": [
