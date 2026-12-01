@@ -8,6 +8,13 @@ archive.org URL(s), size, length and SHA-1. The app checks every downloaded file
 Then fill in anything marked `[TODO ...]`, listen to the whole recording, and set `review` to
 `{"status": "approved", "by": "<name>", "date": "<yyyy-mm-dd>"}`.
 
+## Publishing
+    tools/sign.sh          # signs catalog.json -> catalog.json.sig with ~/.littleears/catalog-signing-key.pem
+    git commit -am "..." && git push
+GitHub Pages serves both files at https://tannerkirkendall.github.io/littleears-catalog/. The app only accepts a
+catalog whose signature checks out against the public key built into it, and whose `version` is higher than the
+one it already has. Always sign after the last edit: an unsigned or stale signature is simply ignored by phones.
+
 ## Rules
 - Public domain or CC0/CC-BY only (no NC or ND). Prefer authors who died 100+ years ago.
 - Every title is listened to in full before approval.
