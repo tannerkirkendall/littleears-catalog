@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "1.11.2",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.11.2/little-ears.apk",
-  "sha256": "fe3692b79c6ab70fcf5cc1dd4e84daa70cd9e945affc78336509c255cac37c48",
-  "size": 10202429,
-  "notes": "Clock and battery at the top in kiosk and pinned mode (can be turned off in Settings)"
+  "versionCode": 31,
+  "versionName": "1.11.3",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.11.3/little-ears.apk",
+  "sha256": "122f6c9dac117523b48ed62d605b8ddb1cbfea12d8d4a97a24712fd61e4f7d6e",
+  "size": 10206393,
+  "notes": "Kiosk setup page with the QR code in grown-up Settings"
 }
