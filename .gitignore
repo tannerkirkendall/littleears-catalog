@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+# signing keys never go in the repo
+*.pem
+keys/
