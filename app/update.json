@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "1.12.0",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.12.0/little-ears.apk",
-  "sha256": "ee1283eecd939f5f07a94146f84340d705c6416c5351b6aaf625f8ecb04c3efb",
-  "size": 10222777,
-  "notes": "New lock button keeps kids out of every control; Grown-ups has a person icon; Again now repeats one song (albums always loop)."
+  "versionCode": 34,
+  "versionName": "1.13.0",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.13.0/little-ears.apk",
+  "sha256": "2a73bf8c97af1fae797a25bc5409779721d0b16404619fdd1841c010035e22ae",
+  "size": 10218805,
+  "notes": "Even out volume: songs and stories play at about the same loudness (Settings > Limits, on by default)"
 }
