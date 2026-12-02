@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "1.13.1",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.13.1/little-ears.apk",
-  "sha256": "b83e9797bd2e4ee482c68c8a5ee96f7d3e219c1b6f1bb7a93f4a4eeb846723f9",
+  "versionCode": 36,
+  "versionName": "1.13.2",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.13.2/little-ears.apk",
+  "sha256": "57f4b8b2b789899164142dc7a5bbaad65b6e558cb852b454ab97d882a977dcc7",
   "size": 10218805,
-  "notes": "Simpler download screens: plain back button, no Scan device button"
+  "notes": "Privacy policy link in grown-up settings; groundwork for the Google Play version"
 }
