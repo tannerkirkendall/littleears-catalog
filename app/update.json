@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "1.11.4",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.11.4/little-ears.apk",
-  "sha256": "f331bc541943ed19e5b454d4e125a981f45fcc3305087d91b5b70ba05986b3b6",
-  "size": 10222773,
-  "notes": "Songs on mixed albums show their own picture while playing"
+  "versionCode": 33,
+  "versionName": "1.12.0",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.12.0/little-ears.apk",
+  "sha256": "ee1283eecd939f5f07a94146f84340d705c6416c5351b6aaf625f8ecb04c3efb",
+  "size": 10222777,
+  "notes": "New lock button keeps kids out of every control; Grown-ups has a person icon; Again now repeats one song (albums always loop)."
 }
