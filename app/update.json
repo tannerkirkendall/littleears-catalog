@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "1.13.0",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.13.0/little-ears.apk",
-  "sha256": "2a73bf8c97af1fae797a25bc5409779721d0b16404619fdd1841c010035e22ae",
+  "versionCode": 35,
+  "versionName": "1.13.1",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.13.1/little-ears.apk",
+  "sha256": "b83e9797bd2e4ee482c68c8a5ee96f7d3e219c1b6f1bb7a93f4a4eeb846723f9",
   "size": 10218805,
-  "notes": "Even out volume: songs and stories play at about the same loudness (Settings > Limits, on by default)"
+  "notes": "Simpler download screens: plain back button, no Scan device button"
 }
