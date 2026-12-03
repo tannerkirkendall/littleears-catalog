@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": 200,
+ "version": 201,
  "storeEnabled": true,
  "mediaBase": "https://tannerkirkendall.github.io/littleears-catalog/media/",
  "bundles": [
@@ -317,16 +317,16 @@
   {
    "id": "where-bear",
    "kind": "story",
-   "title": "Are We There, Bear?",
+   "title": "Are We There Yet, Bear",
    "credits": "Sample content for testing.",
    "tracks": [
     {
-     "title": "Are We There, Bear?",
-     "size": 406410,
-     "sha256": "f3a883f3449f80fd055f328fbed602e33fa5d40e3166e2f0808b917b70583bf0",
+     "title": "Are We There Yet, Bear",
+     "size": 408715,
+     "sha256": "40a562e59ee733124ec140d3a168a3fca5d665f7b1335135694b2344b3331074",
      "seconds": 51,
-     "path": "where-bear/01 Are We There, Bear?.mp3",
-     "sample": "samples/where-bear/01 Are We There, Bear?.mp3"
+     "path": "where-bear/01 Are We There Yet, Bear.mp3",
+     "sample": "samples/where-bear/01 Are We There Yet, Bear.mp3"
     }
    ]
   }
