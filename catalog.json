@@ -1,891 +1,334 @@
 {
-  "schema": 1,
-  "version": 14,
-  "items": [
+ "schema": 2,
+ "version": 200,
+ "storeEnabled": true,
+ "mediaBase": "https://tannerkirkendall.github.io/littleears-catalog/media/",
+ "bundles": [
+  {
+   "id": "hello-little-ears",
+   "productId": null,
+   "title": "Hello, Little Ears",
+   "ages": "0–5",
+   "cover": "covers/hello.jpg",
+   "description": "Three cheerful songs and a short story to say hello. Free for everyone.",
+   "items": [
+    "hello-songs",
+    "bunny-hello"
+   ]
+  },
+  {
+   "id": "sleepy-moon-songs",
+   "productId": "bundle_sleepy_moon_songs",
+   "title": "Sleepy Moon Songs",
+   "ages": "0–4",
+   "cover": "covers/moon.jpg",
+   "description": "Five slow, soft lullabies for winding down at the end of the day.",
+   "items": [
+    "sleepy-moon-songs"
+   ]
+  },
+  {
+   "id": "bedtime-stories-1",
+   "productId": "bundle_bedtime_stories_1",
+   "title": "Bedtime Stories, Volume 1",
+   "ages": "3–6",
+   "cover": "covers/bed.jpg",
+   "description": "Four calm stories for bedtime: a lighthouse cat, a lost mitten, a sleepy train and a counting owl. Each one ends softly.",
+   "items": [
+    "lighthouse-cat",
+    "mitten",
+    "sleepytown",
+    "owl-stars"
+   ]
+  },
+  {
+   "id": "wiggle-and-dance",
+   "productId": "bundle_wiggle_and_dance",
+   "title": "Wiggle and Dance",
+   "ages": "2–6",
+   "cover": "covers/dance.jpg",
+   "description": "Five bouncy tunes for hopping, shaking and freezing in place.",
+   "items": [
+    "wiggle-and-dance"
+   ]
+  },
+  {
+   "id": "car-trip-stories",
+   "productId": "bundle_car_trip_stories",
+   "title": "Car Trip Stories",
+   "ages": "4–7",
+   "cover": "covers/car.jpg",
+   "description": "Stories for the road: a humming highway in three parts, and two bears who keep asking if they're there yet.",
+   "items": [
+    "road-hummed",
+    "where-bear"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "hello-songs",
+   "kind": "music",
+   "title": "Hello Songs",
+   "credits": "Sample content for testing.",
+   "tracks": [
     {
-      "id": "velveteen-rabbit",
-      "kind": "story",
-      "title": "The Velveteen Rabbit",
-      "author": "Margery Williams",
-      "ages": "4+",
-      "description": "A toy rabbit wonders what it means to be Real, and learns that it comes from being loved by a child.",
-      "reader": "Marlo Dianne",
-      "license": "Public domain (LibriVox)",
-      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
-      "source": "https://archive.org/details/velveteen_rabbit_librivox",
-      "cover": "https://archive.org/download/velveteen_rabbit_librivox/Velveteen_Rabbit_1104.jpg",
-      "review": {
-        "status": "approved",
-        "by": "tanner",
-        "date": "2026-12-01",
-        "notes": "Approved by the owner."
-      },
-      "revision": 1,
-      "tracks": [
-        {
-          "title": "The Velveteen Rabbit, or, How Toys Become Real",
-          "size": 13954560,
-          "sha1": "ad5b469ada1b43967af19e9d1d84499cf9356d6a",
-          "seconds": 1730,
-          "urls": [
-            "https://archive.org/download/velveteen_rabbit_librivox/the_velveteen_rabbit_williams_64kb.mp3"
-          ]
-        }
-      ]
+     "title": "Good Morning Sun",
+     "size": 716092,
+     "sha256": "c5660d894041bb4cdf293d6ad903e3f7fa58933b1f644111c87052088dd2f0c9",
+     "seconds": 60,
+     "path": "hello-songs/01 Good Morning Sun.mp3",
+     "sample": "samples/hello-songs/01 Good Morning Sun.mp3"
     },
     {
-      "id": "peter-rabbit-and-others",
-      "kind": "story",
-      "title": "The Tale of Peter Rabbit and Others",
-      "author": "Beatrix Potter",
-      "ages": "3+",
-      "description": "Eighteen of Beatrix Potter's little tales: Peter Rabbit, Tom Kitten, Jemima Puddle-Duck, Mrs. Tiggy-Winkle and more.",
-      "reader": "LibriVox volunteers",
-      "license": "Public domain (LibriVox)",
-      "licenseUrl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://archive.org/details/thetaleofpeterrabbitandothers_2008_librivox",
-      "cover": "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitotherstories_2008.jpg",
-      "review": {
-        "status": "approved",
-        "by": "tanner",
-        "date": "2026-12-01",
-        "notes": "Approved by the owner."
-      },
-      "revision": 1,
-      "tracks": [
-        {
-          "title": "The Tale of Peter Rabbit",
-          "size": 2580786,
-          "sha1": "b1d7bc748d6c6b3210f371ad343b3351ed7d23dd",
-          "seconds": 322,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_01_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Tom Kitten",
-          "size": 2072038,
-          "sha1": "64ee2a614482c8c11c6d426cf5e46037ded48435",
-          "seconds": 259,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_02_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Squirrel Nutkin",
-          "size": 3249147,
-          "sha1": "5a92327a01e05f282aba5fd9222875079afd56c1",
-          "seconds": 406,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_03_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Benjamin Bunny",
-          "size": 3802031,
-          "sha1": "41f380df5ba0b29bf0300de054970f0e689e45c7",
-          "seconds": 475,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_04_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Jemima Puddle-Duck",
-          "size": 4678535,
-          "sha1": "2adeaad0b84fc83e3778c0892c943a40ababbacb",
-          "seconds": 584,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_05_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of the Flopsy bunnies",
-          "size": 4534192,
-          "sha1": "bbb5812679b192069e14a33ce3a2ddbfb31f9a58",
-          "seconds": 566,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_06_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Mrs Tiggy-Winkle",
-          "size": 5239159,
-          "sha1": "8990bf46b7925e6e6eaefe707aae163697ba4665",
-          "seconds": 654,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_07_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Two Bad Mice",
-          "size": 3101666,
-          "sha1": "d2553db1e7f5f835788285a95b62e762ecbccc59",
-          "seconds": 387,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_08_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Johnny Town-Mouse",
-          "size": 4416003,
-          "sha1": "e17ae956a62ab0026b26e5887cbf5e9ef899a628",
-          "seconds": 551,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_09_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Mr. Jeremy Fisher",
-          "size": 2940624,
-          "sha1": "a9deac3f9292ed66882079fdab25a4656d662c5b",
-          "seconds": 354,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_10_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Mrs. Tittlemouse",
-          "size": 4034652,
-          "sha1": "b840e90bf8f8825b2aff5b1eb00e13054389f989",
-          "seconds": 504,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_11_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Story of Miss Moppet",
-          "size": 806868,
-          "sha1": "cf5360e3b4a6d4843b4981154d58c1e2d33e863c",
-          "seconds": 101,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_12_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Mr. Tod",
-          "size": 13546867,
-          "sha1": "4aef690b0a737eab9c8447ad8d83d8e5a6b6cc75",
-          "seconds": 1691,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_13_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Ginger and Pickles",
-          "size": 4928308,
-          "sha1": "20f735258a99354075e5adb7265b7e3c2ea997ad",
-          "seconds": 615,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_14_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of Timmy Tiptoes",
-          "size": 5048586,
-          "sha1": "22d5da54d07baa7b0e561ccc5b50ed055ba0de5f",
-          "seconds": 630,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_15_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Story of a Fierce Bad Rabbit",
-          "size": 772568,
-          "sha1": "5775ad75b5b5abf911a7cc1de50af8de9b07c516",
-          "seconds": 96,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_16_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tale of the Pie and the Patty Pan",
-          "size": 8618820,
-          "sha1": "d8da4a80ee3cb3511145023f5ab9b9c3fb9417c0",
-          "seconds": 1076,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_17_potter_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Tailor of Gloucester",
-          "size": 11070707,
-          "sha1": "96b9561e7a990e77759afa628bb9d4b0ab9659ae",
-          "seconds": 1382,
-          "urls": [
-            "https://archive.org/download/thetaleofpeterrabbitandothers_2008_librivox/peterrabbitandothertales_18_potter_64kb.mp3"
-          ]
-        }
-      ]
+     "title": "Clap Clap Hello",
+     "size": 664995,
+     "sha256": "08e268d76c1a12a3d68e89bb4105d58f74d0e180b1ade712faa4a9347f7a42c4",
+     "seconds": 55,
+     "path": "hello-songs/02 Clap Clap Hello.mp3",
+     "sample": "samples/hello-songs/02 Clap Clap Hello.mp3"
     },
     {
-      "id": "aesop-for-children",
-      "kind": "story",
-      "title": "The Aesop for Children",
-      "author": "Aesop",
-      "ages": "4+",
-      "description": "146 short fables in 37 tracks, each ending with its lesson: the Hare and the Tortoise, the Lion and the Mouse and many more.",
-      "reader": "LibriVox volunteers",
-      "license": "Public domain (LibriVox)",
-      "licenseUrl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://archive.org/details/aesopforchildren_1308_librivox",
-      "cover": "https://archive.org/download/aesopforchildren_1308_librivox/Aesop_Children_1309.jpg",
-      "review": {
-        "status": "approved",
-        "by": "tanner",
-        "date": "2026-12-01",
-        "notes": "Approved by the owner."
-      },
-      "revision": 1,
-      "tracks": [
-        {
-          "title": "Fables 1-4: The Wolf and the Kid; The Tortoise and the Ducks; The Young Crab and His Mother; The Frogs and the Ox",
-          "size": 3075584,
-          "sha1": "71b93b420305a49b47c082556cb0202b6a2c3e78",
-          "seconds": 375,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_01_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 5-8: The Dog, the Cock, and the Fox; Belling the Cat; The Eagle and the Jackdaw; The Boy and the Filberts",
-          "size": 2947072,
-          "sha1": "d682e2c5685ca9f7d3156abccd344f36bbb8222b",
-          "seconds": 359,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_02_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 9-12: Hercules and the Wagoner; The Kid and the Wolf; The Town Mouse and the Country Mouse; The Fox and the Grapes",
-          "size": 2661376,
-          "sha1": "42bcd1fa47b379fbb90388df4787b5b9157f64fd",
-          "seconds": 324,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_03_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 13-16: The Bundle of Sticks; The Wolf and the Crane; The Ass and His Driver; The Oxen and the Wheels",
-          "size": 2280448,
-          "sha1": "cbba7329a9a14f38ea949e8f9d1b0def8d5faf49",
-          "seconds": 276,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_04_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 17-20: The Lion and the Mouse; The Shepherd Boy and the Wolf; The Gnat and the Bull; The Plane Tree",
-          "size": 3127296,
-          "sha1": "d0c552acec6c6396b0450345b1aa06cb8ac08d78",
-          "seconds": 382,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_05_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 21-24: The Farmer and the Stork; The Sheep and the Pig; The Travelers and the Purse; The Lion and the Ass",
-          "size": 1987584,
-          "sha1": "34bf35741e6df5c336bbc99827adbec2f99acecc",
-          "seconds": 239,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_06_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 25-28: The Frogs Who Wished for a King; The Owl and the Grasshopper; The Wolf and His Shadow; The Oak and the Reeds",
-          "size": 3035136,
-          "sha1": "e2e4e70dcada65893c1298c65db3116773915741",
-          "seconds": 370,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_07_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 29-32: The Rat and the Elephant; The Boys and the Frogs; The Crow and the Pitcher; The Ants and the Grasshopper",
-          "size": 2083328,
-          "sha1": "1add1e7993f217f70f26b63a78a759dd677ec6d5",
-          "seconds": 251,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_08_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 33-36: The Ass Carrying the Image; A Raven and a Swan; The Two Goats; The Ass and the Load of Salt",
-          "size": 2265600,
-          "sha1": "c86e338c30cd2abb5a824c9c883a79134b017ccb",
-          "seconds": 274,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_09_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 37-40: The Lion and the Gnat; The Leap at Rhodes; The Cock and the Jewel; The Monkey and the Camel",
-          "size": 1933824,
-          "sha1": "33cda744080d495e26142c79b545e3c57a2e2a00",
-          "seconds": 233,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_10_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 41-44: The Wild Boar and the Fox; The Ass, the Fox, and the Lion; The Birds, the Beasts, and the Bat; The Lion, the Bear, and the Fox",
-          "size": 2338816,
-          "sha1": "0b41f9063d249701a4a3702fdac390f568696377",
-          "seconds": 283,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_11_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 45-48: The Wolf and the Lamb; The Wolf and the Sheep; The Hares and the Frogs; The Fox and the Stork",
-          "size": 2480640,
-          "sha1": "12327e0e25ce4b7ebfa659e3cfa9d17a5c8432be",
-          "seconds": 301,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_12_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 49-52: The Travelers and the Sea; The Wolf and the Lion; The Stag and His Reflection; The Peacock",
-          "size": 1815040,
-          "sha1": "b2be996e6ee05e5e8303f92f05633ffdaa59682f",
-          "seconds": 218,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_13_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 53-56: The Mice and the Weasels; The Wolf and the Lean Dog; The Fox and the Lion; The Lion and the Ass",
-          "size": 2318848,
-          "sha1": "ca4e2f6b4d752d59d2cff016efbcf9c62f86dc2e",
-          "seconds": 281,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_14_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 57-60: The Dog and His Master's Dinner; The Vain Jackdaw and his Borrowed Feathers; The Monkey and the Dolphin; The Wolf and the Ass",
-          "size": 2483200,
-          "sha1": "40df7578be30819632bad97bd78a1a0f2a1a6c8a",
-          "seconds": 301,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_15_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 61-64: The Monkey and the Cat; The Dogs and the Fox; The Dogs and the Hides; The Rabbit, the Weasel, and the Cat",
-          "size": 1875968,
-          "sha1": "fc0344280796062ae54a7e1e9267f2759b4ddf6c",
-          "seconds": 225,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_16_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 65-68: The Bear and the Bees; The Fox and the Leopard: The Heron; The Cock and the Fox",
-          "size": 2447872,
-          "sha1": "4b04a3fdd79dccf6c8722f0d79d8ffb8d64be47d",
-          "seconds": 297,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_17_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 69-72: The Dog in the Manger; The Wolf and the Goat; The Ass and the Grasshoppers; The Mule",
-          "size": 2582528,
-          "sha1": "e3da48c6f4925e4ecb049b7f7ba020f3921e8fdb",
-          "seconds": 314,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_18_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 73-76: The Fox and the Goat; The Cat the Cock, and the Young Mouse; The Wolf and the Shepherd; The Peacock and the Crane",
-          "size": 3553792,
-          "sha1": "6262b66209647fba0fb38fc5396803a37323d75d",
-          "seconds": 435,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_19_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 77-80: The Farmer and the Cranes; The Farmer and His Sons; The Two Pots; The Goose and the Golden Egg",
-          "size": 3411456,
-          "sha1": "dd572b1af236496cc3c06380259707a4b9323843",
-          "seconds": 417,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_20_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 81-84: The Fighting Bulls and the Frog; The Mouse and the Weasel; The Farmer and the Snake; The Goatherd and the Wild Goats",
-          "size": 2245120,
-          "sha1": "dbb1479ca73c9744f9ca7cf153ea32fcc3178482",
-          "seconds": 272,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_21_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 85-88: The Spendthrift and the Swallow; The Cat and the Birds; The Dog and the Oyster; The Astrologer",
-          "size": 2228224,
-          "sha1": "063d4cfa87f313f2b3846b9ff05b0a1d42e41004",
-          "seconds": 270,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_22_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 89-92: Three Bullocks and a Lion; Mercury and the Woodman; The Frog and the Mouse; The Fox and the Crab",
-          "size": 3614208,
-          "sha1": "af3cf4f9217d8a7d60cb2c89112791ed4a867ff2",
-          "seconds": 443,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_23_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 93-96: The Serpent and the Eagle; The Wolf in Sheep's Clothing; The Bull and the Goat; The Eagle and the Beetle",
-          "size": 3039744,
-          "sha1": "87b0819c31da856bdba0bc8ffe2c734a41e422e1",
-          "seconds": 371,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_24_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 97-100: The Old Lion and the Fox; The Man and the Lion; The Ass and the Lap Dog; The Milkmaid and Her Pail",
-          "size": 2630144,
-          "sha1": "46bf64a132fbe5e0ede64d84db8b59750c4e386e",
-          "seconds": 320,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_25_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 101-104: The Wolf and the Shepherd; The Goatherd and the Goat; The Miser; The Wolf and the House Dog",
-          "size": 2523136,
-          "sha1": "c0e75dd457f8bb343c6e837e5997ba4a9bddb621",
-          "seconds": 306,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_26_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 105-108: The Fox and the Hedgehog; The Bat and the Weasels; The Quack Toad; The Fox Without a Tail",
-          "size": 2679296,
-          "sha1": "73f374e607db5f212cdfc2a1444179addcb4e8f9",
-          "seconds": 326,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_27_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 109-112: The Mischievous Dog; The Rose and the Butterfly; The Cat and the Fox; The Boy and the Nettles",
-          "size": 2221056,
-          "sha1": "459f829a613745a040aac5c976c7342c9b64f2b3",
-          "seconds": 269,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_28_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 113-116: The Old Lion; The Fox and the Pheasants; Two Travelers and a Bear; The Porcupine and the Snakes",
-          "size": 2557440,
-          "sha1": "8a18ae6d18717a112e99add08b6fc2a54ad32e9a",
-          "seconds": 311,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_29_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 117-120: The Fox and the Monkey; The Mother and the Wolf; The Flies and the Honey; The Eagle and the Kite",
-          "size": 2088448,
-          "sha1": "1c2ba50d9064721e77429da4eae6a74c1dbcee6d",
-          "seconds": 252,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_30_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 121-124: The Stag, the Sheep, and the Wolf; The Animals and the Plague; The Shepherd and the Lion; The Dog and His Reflection",
-          "size": 2789376,
-          "sha1": "2101409ce7bc41f788f4b9d50a6bbe8e5fc220f2",
-          "seconds": 340,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_31_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 125-128: The Hare and the Tortoise; The Bees and Wasps, and the Hornet; The Lark and Her Young Ones; The Cat and the Old Rat",
-          "size": 3463680,
-          "sha1": "ea7f0444953812eb785fb8ee3693930fe650d095",
-          "seconds": 424,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_32_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 129-132: The Fox and the Crow; The Ass and His Shadow; The Miller, His Son, and the Ass; The Ant and the Dove",
-          "size": 3109376,
-          "sha1": "7c91f5a19079961749ef4158b353e7be82576745",
-          "seconds": 380,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_33_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 133-136: The Man and the Satyr; The Wolf, the Kid, and the Goat; The Swallow and the Crow; Jupiter and the Monkey",
-          "size": 1825792,
-          "sha1": "54d85e56096e0069814f90da776d974de37000b4",
-          "seconds": 219,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_34_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 137-140: The Lion, the Ass, and the Fox; The Lion's Share; The Mole and his Mother; The North Wind and the Sun",
-          "size": 2332672,
-          "sha1": "1e625b2c36fdc193a2db6223d50c5bc542fd6cde",
-          "seconds": 283,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_35_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 141-144: The Hare and His Ears; The Wolves and the Sheep; The Fox and the Cock; The Ass in the Lion's Skin",
-          "size": 3582464,
-          "sha1": "a0c53a37c6dcf523ab4c9a094599b021afe48d7f",
-          "seconds": 439,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_36_aesop_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Fables 145-146: The Fisherman and the Little Fish; The Fighting Cocks and the Eagle",
-          "size": 1013760,
-          "sha1": "172a2e612fa3f35e1bad7777f8a88c93f58710b5",
-          "seconds": 118,
-          "urls": [
-            "https://archive.org/download/aesopforchildren_1308_librivox/theaesopforchildren_37_aesop_64kb.mp3"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "wonderful-wizard-of-oz",
-      "kind": "story",
-      "title": "The Wonderful Wizard of Oz",
-      "author": "L. Frank Baum",
-      "ages": "6+",
-      "description": "Dorothy and Toto are carried to the Land of Oz and follow the yellow brick road with the Scarecrow, the Tin Woodman and the Cowardly Lion.",
-      "reader": "Phil Chenevert",
-      "license": "Public domain (LibriVox)",
-      "licenseUrl": "http://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://archive.org/details/wizardofoz_pc_librivox",
-      "cover": "https://archive.org/download/wizardofoz_pc_librivox/Wonderful_Wizard_Oz_Solo_V2_1202.jpg",
-      "review": {
-        "status": "approved",
-        "by": "tanner",
-        "date": "2026-12-01",
-        "notes": "Approved by the owner."
-      },
-      "revision": 1,
-      "tracks": [
-        {
-          "title": "The Cyclone",
-          "size": 3611389,
-          "sha1": "a14334c88fdd8af1d18e487d33d96c9d0716a69a",
-          "seconds": 451,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_01_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Council With the Munchkins",
-          "size": 5828263,
-          "sha1": "ea6a077f4d0f0e71d98539fee99bdbdd180fb0f3",
-          "seconds": 728,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_02_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "How Dorothy Saved the Scarecrow",
-          "size": 5791693,
-          "sha1": "4ff3db8ab409566eb3fe95a6215fdbff4fc6116f",
-          "seconds": 723,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_03_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Road Through the Forest",
-          "size": 4266974,
-          "sha1": "2e420d75501ca8ef152cdbb7e9505ae5dc55f180",
-          "seconds": 533,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_04_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Rescue of the Tin Woodman",
-          "size": 5852086,
-          "sha1": "a730956368f69c5c644f5752e326d054eefe73a0",
-          "seconds": 731,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_05_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Cowardly Lion",
-          "size": 4529860,
-          "sha1": "74821df1489b5b219f4ea6aacbf28abb6f689123",
-          "seconds": 566,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_06_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Journey to the Great Oz",
-          "size": 5486579,
-          "sha1": "702ad2be69a43c0655586a60cad0d227e9dcd3b5",
-          "seconds": 685,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_07_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Deadly Poppy Field",
-          "size": 5827419,
-          "sha1": "1ba2f18882c2125e1e464a7669a69bed1fafdf47",
-          "seconds": 728,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_08_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Queen of the Field Mice",
-          "size": 4271153,
-          "sha1": "6a40f22c05f7afcc8b0c268000584eff46c5a5d1",
-          "seconds": 533,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_09_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Guardian of the Gates",
-          "size": 5947586,
-          "sha1": "e0d0a01b0cc2d2620ec536b1003d2fba01052fa4",
-          "seconds": 743,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_10_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Emerald City of Oz",
-          "size": 10802179,
-          "sha1": "5b262a6de5d31bfbe954bcbff3da4ebd8e6d457f",
-          "seconds": 1350,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_11_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Search for the Wicked Witch",
-          "size": 10896020,
-          "sha1": "96dcaf16d2f38a203abf2533c685f95cd0d6ae66",
-          "seconds": 1361,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_12_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Rescue",
-          "size": 3476596,
-          "sha1": "06e602a91496295ad6323abd78f85a002faab91f",
-          "seconds": 434,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_13_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Winged Monkeys",
-          "size": 5501825,
-          "sha1": "71c664666454612ca5741f73309a46f71322caa5",
-          "seconds": 687,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_14_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Discovery of Oz, the Terrible",
-          "size": 8098621,
-          "sha1": "00b11ed99669b56cb75ce5aef4845b22276f7a15",
-          "seconds": 1012,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_15_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Magic Art of the Great Humbug",
-          "size": 2916345,
-          "sha1": "f31ebc675135adf177ac67dfe00c403a6f10acb2",
-          "seconds": 364,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_16_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "How The Balloon Was Launched",
-          "size": 3433355,
-          "sha1": "b41bc7a3ba61051ab6897fcedd7da317ec15b61c",
-          "seconds": 429,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_17_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Away to the South",
-          "size": 3547029,
-          "sha1": "e6964c721664c7f9953358693ff0ebf75fa16711",
-          "seconds": 443,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_18_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Attacked by the Fighting Trees",
-          "size": 3104005,
-          "sha1": "31d7aae78f3591ab27e3b21a9cadecedeae362b0",
-          "seconds": 387,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_19_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Dainty China Country",
-          "size": 4634775,
-          "sha1": "5903236fca64931b8772a344de4d15cfa5bebaeb",
-          "seconds": 579,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_20_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Lion Becomes the King of Beasts",
-          "size": 2963367,
-          "sha1": "9c3eedec2848c0e6313d174f6dfbc7ce67fb59d9",
-          "seconds": 370,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_21_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "The Country of the Quadlings",
-          "size": 2979034,
-          "sha1": "71ff9fe45d92c8f405b4e2709c3fce2a56756a7e",
-          "seconds": 372,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_22_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Glinda The Good Witch Grants Dorothy's Wish",
-          "size": 4067414,
-          "sha1": "062e4e3259091fa9ca6754f4aecb6f7f1a7e4d81",
-          "seconds": 508,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_23_baum_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Home Again",
-          "size": 497592,
-          "sha1": "49cd9021f2249da2230c86c56891ac0e24502d43",
-          "seconds": 62,
-          "urls": [
-            "https://archive.org/download/wizardofoz_pc_librivox/wonderfulwizardofoz_24_baum_64kb.mp3"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "real-mother-goose",
-      "kind": "story",
-      "title": "The Real Mother Goose",
-      "author": "Anonymous",
-      "ages": "2+",
-      "description": "Classic nursery rhymes read aloud, from Humpty Dumpty to Little Bo-Peep.",
-      "reader": "Allyson Hester",
-      "license": "Public domain (LibriVox)",
-      "licenseUrl": "http://creativecommons.org/licenses/publicdomain/",
-      "source": "https://archive.org/details/real_mother_goose_ah_librivox",
-      "cover": "https://archive.org/download/real_mother_goose_ah_librivox/real_mother_goose_1101.jpg",
-      "review": {
-        "status": "pending",
-        "by": null,
-        "date": null,
-        "notes": "Needs a full listen before approval. The 1916 book has a few dated rhymes; check each section."
-      },
-      "revision": 1,
-      "tracks": [
-        {
-          "title": "Rhymes, part 1",
-          "size": 10580136,
-          "sha1": "0851c5122def4402f81feba2cc0ced7137a65896",
-          "seconds": 1322,
-          "urls": [
-            "https://archive.org/download/real_mother_goose_ah_librivox/mothergoose_01_anonymous_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Rhymes, part 2",
-          "size": 9534611,
-          "sha1": "f4af0fa09123e888f0a82457fa37286bc4a2419a",
-          "seconds": 1191,
-          "urls": [
-            "https://archive.org/download/real_mother_goose_ah_librivox/mothergoose_02_anonymous_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Rhymes, part 3",
-          "size": 8112923,
-          "sha1": "544072cbab3fd2e4b4d57f5c8daf01340389f642",
-          "seconds": 1014,
-          "urls": [
-            "https://archive.org/download/real_mother_goose_ah_librivox/mothergoose_03_anonymous_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Rhymes, part 4",
-          "size": 10281922,
-          "sha1": "b34a29688aa9a8dd78d5fbe6a92f094fca65a82b",
-          "seconds": 1285,
-          "urls": [
-            "https://archive.org/download/real_mother_goose_ah_librivox/mothergoose_04_anonymous_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Rhymes, part 5",
-          "size": 9486546,
-          "sha1": "c21b515115480724631c26d5326b673205c6dfd0",
-          "seconds": 1185,
-          "urls": [
-            "https://archive.org/download/real_mother_goose_ah_librivox/mothergoose_05_anonymous_64kb.mp3"
-          ]
-        },
-        {
-          "title": "Rhymes, part 6",
-          "size": 7982729,
-          "sha1": "d3f49979e2b136355df8e0cdf413d0a71b775ac6",
-          "seconds": 997,
-          "urls": [
-            "https://archive.org/download/real_mother_goose_ah_librivox/mothergoose_06_anonymous_64kb.mp3"
-          ]
-        }
-      ]
+     "title": "Wave Bye-Bye",
+     "size": 744927,
+     "sha256": "a4eccd22a5657d5efee931894d73e7647c50bfe48f4496bd2bd50f086cbd7724",
+     "seconds": 62,
+     "path": "hello-songs/03 Wave Bye-Bye.mp3",
+     "sample": "samples/hello-songs/03 Wave Bye-Bye.mp3"
     }
-  ],
-  "updated": "2026-12-01"
+   ]
+  },
+  {
+   "id": "bunny-hello",
+   "kind": "story",
+   "title": "Bunny's Big Hello",
+   "credits": "Sample content for testing.",
+   "tracks": [
+    {
+     "title": "Bunny's Big Hello",
+     "size": 400556,
+     "sha256": "deca513797ce4bd5a4fa33d93c3ec0d6c434026a59fc53af5c68ca7127388fc0",
+     "seconds": 50,
+     "path": "bunny-hello/01 Bunny's Big Hello.mp3",
+     "sample": "samples/bunny-hello/01 Bunny's Big Hello.mp3"
+    }
+   ]
+  },
+  {
+   "id": "sleepy-moon-songs",
+   "kind": "music",
+   "title": "Sleepy Moon Songs",
+   "credits": "Sample content for testing.",
+   "tracks": [
+    {
+     "title": "Hush, Little Star",
+     "size": 679423,
+     "sha256": "4b152358ed5a404298ddb61c3269040e37802ab023a51f8dd8d9aa0fd795df50",
+     "seconds": 57,
+     "path": "sleepy-moon-songs/01 Hush, Little Star.mp3",
+     "sample": "samples/sleepy-moon-songs/01 Hush, Little Star.mp3"
+    },
+    {
+     "title": "Blanket Boat",
+     "size": 642115,
+     "sha256": "5c0f932cc4dfa5c7b734901553ec247b4cc8e1dd69866fd87b860ab80833ab82",
+     "seconds": 53,
+     "path": "sleepy-moon-songs/02 Blanket Boat.mp3",
+     "sample": "samples/sleepy-moon-songs/02 Blanket Boat.mp3"
+    },
+    {
+     "title": "Moon on the Window",
+     "size": 699799,
+     "sha256": "b8c7e9f028e3b4a966ac3965f6406eb72aa7847571c75e3eef3adf79e60ecfb1",
+     "seconds": 58,
+     "path": "sleepy-moon-songs/03 Moon on the Window.mp3",
+     "sample": "samples/sleepy-moon-songs/03 Moon on the Window.mp3"
+    },
+    {
+     "title": "Slow Clouds",
+     "size": 660295,
+     "sha256": "3d2a9a25a14aa7723b31f5bffec5f798feff98b7bd2ae0975924cb75bc338d8d",
+     "seconds": 55,
+     "path": "sleepy-moon-songs/04 Slow Clouds.mp3",
+     "sample": "samples/sleepy-moon-songs/04 Slow Clouds.mp3"
+    },
+    {
+     "title": "Goodnight Toes",
+     "size": 721738,
+     "sha256": "9d7d225fea5c7aa72a864790ee2539bf7f2a15ce5964c37a4c05f57f0c30477e",
+     "seconds": 60,
+     "path": "sleepy-moon-songs/05 Goodnight Toes.mp3",
+     "sample": "samples/sleepy-moon-songs/05 Goodnight Toes.mp3"
+    }
+   ]
+  },
+  {
+   "id": "lighthouse-cat",
+   "kind": "story",
+   "title": "The Lighthouse Cat",
+   "credits": "Sample content for testing.",
+   "tracks": [
+    {
+     "title": "The Lighthouse Cat",
+     "size": 461163,
+     "sha256": "17caad6eaa0ae636bdf6115ddfab41c649e9c6c2a406ffab050c7528eabacad3",
+     "seconds": 58,
+     "path": "lighthouse-cat/01 The Lighthouse Cat.mp3",
+     "sample": "samples/lighthouse-cat/01 The Lighthouse Cat.mp3"
+    }
+   ]
+  },
+  {
+   "id": "mitten",
+   "kind": "story",
+   "title": "Mitten Finds Its Way",
+   "credits": "Sample content for testing.",
+   "tracks": [
+    {
+     "title": "Lost in the Snow",
+     "size": 353953,
+     "sha256": "d4d4280ceb28a11f90607f962ec4209e28b2d5a921b34ae44162eabe67dec344",
+     "seconds": 44,
+     "path": "mitten/01 Lost in the Snow.mp3",
+     "sample": "samples/mitten/01 Lost in the Snow.mp3"
+    },
+    {
+     "title": "Home Again",
+     "size": 379025,
+     "sha256": "298d1fd749943df5c1c596db220846cd6611e4ba3d5876a31c7fff458dc2d493",
+     "seconds": 47,
+     "path": "mitten/02 Home Again.mp3",
+     "sample": "samples/mitten/02 Home Again.mp3"
+    }
+   ]
+  },
+  {
+   "id": "sleepytown",
+   "kind": "story",
+   "title": "The Last Train to Sleepytown",
+   "credits": "Sample content for testing.",
+   "tracks": [
+    {
+     "title": "The Last Train to Sleepytown",
+     "size": 426699,
+     "sha256": "5a24215d8c5bbfc68df06cf0cd561b10f98a83e642d0cd9935d8c4b6c70b44a6",
+     "seconds": 53,
+     "path": "sleepytown/01 The Last Train to Sleepytown.mp3",
+     "sample": "samples/sleepytown/01 The Last Train to Sleepytown.mp3"
+    }
+   ]
+  },
+  {
+   "id": "owl-stars",
+   "kind": "story",
+   "title": "Owl Counts the Stars",
+   "credits": "Sample content for testing.",
+   "tracks": [
+    {
+     "title": "Owl Counts the Stars",
+     "size": 458238,
+     "sha256": "52c3f53062f4b329204f886951892e221d14d222ed8879c374653f4c4c19c009",
+     "seconds": 57,
+     "path": "owl-stars/01 Owl Counts the Stars.mp3",
+     "sample": "samples/owl-stars/01 Owl Counts the Stars.mp3"
+    }
+   ]
+  },
+  {
+   "id": "wiggle-and-dance",
+   "kind": "music",
+   "title": "Wiggle and Dance",
+   "credits": "Sample content for testing.",
+   "tracks": [
+    {
+     "title": "Hop Hop Hop",
+     "size": 601048,
+     "sha256": "30d3d57d51958f0a92a465c65d0580280a37101b68fb518c0b359c2d9ebe979e",
+     "seconds": 50,
+     "path": "wiggle-and-dance/01 Hop Hop Hop.mp3",
+     "sample": "samples/wiggle-and-dance/01 Hop Hop Hop.mp3"
+    },
+    {
+     "title": "Shaky Shaky",
+     "size": 573463,
+     "sha256": "94482bbcc3ebb841a407caef58eff7307268b35bf679c637bd5b04ba6826675a",
+     "seconds": 48,
+     "path": "wiggle-and-dance/02 Shaky Shaky.mp3",
+     "sample": "samples/wiggle-and-dance/02 Shaky Shaky.mp3"
+    },
+    {
+     "title": "Tiptoe March",
+     "size": 642114,
+     "sha256": "d46716b53977c54a2ecf5681d8979c36b4961ab243bc33784fa6e1cd06f24fa3",
+     "seconds": 53,
+     "path": "wiggle-and-dance/03 Tiptoe March.mp3",
+     "sample": "samples/wiggle-and-dance/03 Tiptoe March.mp3"
+    },
+    {
+     "title": "Spin Around",
+     "size": 582240,
+     "sha256": "0771fe5de90914b1314579c06fd786c2a5d30087ac513bb455163e5f46a1d3b7",
+     "seconds": 48,
+     "path": "wiggle-and-dance/04 Spin Around.mp3",
+     "sample": "samples/wiggle-and-dance/04 Spin Around.mp3"
+    },
+    {
+     "title": "Freeze Dance",
+     "size": 610767,
+     "sha256": "7166ce8e15726d2501553dd35c53a148624568c830ce566b4ec9251a54fd4b06",
+     "seconds": 51,
+     "path": "wiggle-and-dance/05 Freeze Dance.mp3",
+     "sample": "samples/wiggle-and-dance/05 Freeze Dance.mp3"
+    }
+   ]
+  },
+  {
+   "id": "road-hummed",
+   "kind": "story",
+   "title": "The Road That Hummed",
+   "credits": "Sample content for testing.",
+   "tracks": [
+    {
+     "title": "The Humming Road",
+     "size": 188862,
+     "sha256": "cbafd00fff12768bc5e4017d80c377c2b56f1d81f3ec44ef533cce52de5ab19a",
+     "seconds": 23,
+     "path": "road-hummed/01 The Humming Road.mp3",
+     "sample": "samples/road-hummed/01 The Humming Road.mp3"
+    },
+    {
+     "title": "Things Out the Window",
+     "size": 220841,
+     "sha256": "9585a4acf79c00b28e2998102ede705aa664840d0682912e16e6d035ad1554b7",
+     "seconds": 28,
+     "path": "road-hummed/02 Things Out the Window.mp3",
+     "sample": "samples/road-hummed/02 Things Out the Window.mp3"
+    },
+    {
+     "title": "Grandma's Gate",
+     "size": 179456,
+     "sha256": "0a01439e526c7566f6ae5b22a1f95be7c389d9f17c214c57f6b426e9840e0f1a",
+     "seconds": 22,
+     "path": "road-hummed/03 Grandma's Gate.mp3",
+     "sample": "samples/road-hummed/03 Grandma's Gate.mp3"
+    }
+   ]
+  },
+  {
+   "id": "where-bear",
+   "kind": "story",
+   "title": "Are We There, Bear?",
+   "credits": "Sample content for testing.",
+   "tracks": [
+    {
+     "title": "Are We There, Bear?",
+     "size": 406410,
+     "sha256": "f3a883f3449f80fd055f328fbed602e33fa5d40e3166e2f0808b917b70583bf0",
+     "seconds": 51,
+     "path": "where-bear/01 Are We There, Bear?.mp3",
+     "sample": "samples/where-bear/01 Are We There, Bear?.mp3"
+    }
+   ]
+  }
+ ]
 }

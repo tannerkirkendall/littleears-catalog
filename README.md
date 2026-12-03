@@ -1,12 +1,15 @@
 # Little Ears catalog
 
-The curated, public-domain library offered in the Little Ears app. `catalog.json` lists every title, each track's
-archive.org URL(s), size, length and SHA-1. The app checks every downloaded file against its SHA-1.
+The Little Ears shop: `catalog.json` (schema 2) lists the bundles (free, or a Google Play one-time product) and the
+songs and stories in them; `media/` holds the audio, the 30-second samples and the covers. The app checks every
+downloaded file against its size and SHA-256.
 
-## Adding a title
-    tools/add_item.py <archive.org id> --id <stable-id> --kind story|music --ages 4+ [--tracks 1-5] --write
-Then fill in anything marked `[TODO ...]`, listen to the whole recording, and set `review` to
-`{"status": "approved", "by": "<name>", "date": "<yyyy-mm-dd>"}`.
+**Right now this is a mock shop for testing** (original placeholder songs and stories, made by
+`tools/sample-store/make_sample_store.py` in the app repo). Replace it with the real bundles before launch.
+
+## Building a catalog
+In the app repo: `tools/build_catalog.py spec.json MEDIA_DIR catalog.json` (one folder per title; fills in size,
+SHA-256 and length, cuts the samples). Then copy `catalog.json` here and the media into `media/`.
 
 ## Publishing
     tools/sign.sh          # signs catalog.json -> catalog.json.sig with ~/.littleears/catalog-signing-key.pem
@@ -16,7 +19,7 @@ catalog whose signature checks out against the public key built into it, and who
 one it already has. Always sign after the last edit: an unsigned or stale signature is simply ignored by phones.
 
 ## Rules
-- Public domain or CC0/CC-BY only (no NC or ND). Prefer authors who died 100+ years ago.
-- Every title is listened to in full before approval.
-- Never reuse an `id`. To take a title down, set `"withdrawn": true`; apps remove it from phones on their next sync.
-- `version` goes up on every change (the tool does this); apps ignore a catalog older than the one they have.
+- Bundles never change their `productId`. To stop selling one, set `"status": "retired"` (owners keep it);
+  `"pulled"` takes its titles off phones on the next sync (content or legal problems only).
+- `storeEnabled` switches the shop on or off in the app without an app update.
+- `version` goes up on every change; apps ignore a catalog older than the one they have.
