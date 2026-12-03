@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "1.14.0",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.14.0/little-ears.apk",
-  "sha256": "4c32bebc47a612109207e5cc87e89ea4068547dab9d5e8f3fb8e72ff314287e3",
-  "size": 10260700,
-  "notes": "New grown-up menu: Discover (Little Ears shop) and Library tabs, Settings behind the cog. The free archive.org library is gone."
+  "versionCode": 39,
+  "versionName": "1.14.1",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.14.1/little-ears.apk",
+  "sha256": "d23f90ec43823a8d93ee243b74b0cd88b9581e4b62eb45df8d61a6bd0ca4ddff",
+  "size": 10260696,
+  "notes": "Little Ears shop fixes: downloads with unusual file names, and titles shown with their real punctuation."
 }
