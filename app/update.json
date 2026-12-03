@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "1.13.2",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.13.2/little-ears.apk",
-  "sha256": "57f4b8b2b789899164142dc7a5bbaad65b6e558cb852b454ab97d882a977dcc7",
+  "versionCode": 37,
+  "versionName": "1.13.3",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.13.3/little-ears.apk",
+  "sha256": "98ba33db62a4b2ec513aec52b51b86ad0ebf38c4f29ea5ab2ddcb0d0492c1b71",
   "size": 10218805,
-  "notes": "Privacy policy link in grown-up settings; groundwork for the Google Play version"
+  "notes": "Even out volume no longer re-checks whole albums after every sync"
 }
