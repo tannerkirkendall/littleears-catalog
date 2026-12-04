@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "1.15.1",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.1/little-ears.apk",
-  "sha256": "a58a3707c563f4325d55b98d36e5ed5241083e096d8f1b30fae1053f2aa645b8",
-  "size": 10277080,
-  "notes": "Discover shows when more songs and stories are on the way."
+  "versionCode": 43,
+  "versionName": "1.15.2",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.2/little-ears.apk",
+  "sha256": "b33718306a7a006b309e3b925432e7d8d4433e206e140af9dfddccbf2dcc2ada",
+  "size": 10293464,
+  "notes": "The shop shows each song's picture, and story covers."
 }
