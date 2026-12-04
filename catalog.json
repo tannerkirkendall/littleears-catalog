@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": 301,
+ "version": 302,
  "storeEnabled": true,
  "mediaBase": "https://media.tannerkirkendall.com/",
  "bundles": [
@@ -9,7 +9,7 @@
    "productId": null,
    "title": "Nursery Classics",
    "ages": "0–5",
-   "cover": "covers/nursery-classics.jpg",
+   "cover": "covers/nursery-classics-2.jpg",
    "description": "Sing along with Twinkle, Twinkle, Little Star, The Itsy Bitsy Spider and Humpty Learns to Try, then settle in for The Three Little Pigs. Free for everyone.",
    "items": [
     "nursery-classics",
@@ -22,30 +22,34 @@
    "id": "nursery-classics",
    "kind": "music",
    "title": "Nursery Classics",
+   "cover": "covers/nursery-classics-2.jpg",
    "tracks": [
     {
      "title": "Twinkle, Twinkle, Little Star",
-     "size": 3601912,
-     "sha256": "66c6b9c6c47dc131a51d96e4c5f86a397c774eb763845d8e27f0c22bb9d53b87",
+     "size": 3638713,
+     "sha256": "d7458b2ffa9ab7b93c0a7ab73313d37bc711bfc20327b6157f92d4a75f2ef1ae",
      "seconds": 150,
-     "path": "nursery-classics/01 Twinkle, Twinkle, Little Star.mp3",
-     "sample": "samples/nursery-classics/01 Twinkle, Twinkle, Little Star.mp3"
+     "path": "nursery-classics-2/01 Twinkle, Twinkle, Little Star.mp3",
+     "sample": "samples/nursery-classics-2/01 Twinkle, Twinkle, Little Star.mp3",
+     "cover": "art/twinkle.jpg"
     },
     {
      "title": "The Itsy Bitsy Spider",
-     "size": 2161826,
-     "sha256": "fa80393e32530b5fdad560d67128778be6c7a98ca2b2e746d9d9babe6027ee05",
+     "size": 2202628,
+     "sha256": "1e2278e31e18d0331c2163ddb5a6a748e1e56fefe3c829e9eb19f91c09ea4e73",
      "seconds": 90,
-     "path": "nursery-classics/02 The Itsy Bitsy Spider.mp3",
-     "sample": "samples/nursery-classics/02 The Itsy Bitsy Spider.mp3"
+     "path": "nursery-classics-2/02 The Itsy Bitsy Spider.mp3",
+     "sample": "samples/nursery-classics-2/02 The Itsy Bitsy Spider.mp3",
+     "cover": "art/itsy-bitsy-spider.jpg"
     },
     {
      "title": "Humpty Learns to Try",
-     "size": 3601903,
-     "sha256": "00e7f8b4202d6cfdd9e8483f8e1665d0e5a6c4134e92f42993676d5c9ef9b1c9",
+     "size": 3650563,
+     "sha256": "a5582a9d9927d3962876bfcc8af54f0fedd601f5e2f11f014875a5bbf3287b8e",
      "seconds": 150,
-     "path": "nursery-classics/03 Humpty Learns to Try.mp3",
-     "sample": "samples/nursery-classics/03 Humpty Learns to Try.mp3"
+     "path": "nursery-classics-2/03 Humpty Learns to Try.mp3",
+     "sample": "samples/nursery-classics-2/03 Humpty Learns to Try.mp3",
+     "cover": "art/humpty.jpg"
     }
    ]
   },
@@ -53,14 +57,16 @@
    "id": "three-little-pigs",
    "kind": "story",
    "title": "The Three Little Pigs",
+   "cover": "covers/three-little-pigs.jpg",
    "tracks": [
     {
      "title": "The Three Little Pigs",
-     "size": 5578020,
-     "sha256": "68a9deb96144a9e86741e9512c8ede072bd2ccf48c3196a011ffc14aae5aee8e",
+     "size": 5616618,
+     "sha256": "7daa2e07e95da3f93574a10330893bab051cc49892e674fdebcc3d73bfcad3d5",
      "seconds": 232,
-     "path": "three-little-pigs/01 The Three Little Pigs.mp3",
-     "sample": "samples/three-little-pigs/01 The Three Little Pigs.mp3"
+     "path": "three-little-pigs-2/01 The Three Little Pigs.mp3",
+     "sample": "samples/three-little-pigs-2/01 The Three Little Pigs.mp3",
+     "cover": "art/three-little-pigs.jpg"
     }
    ]
   }
