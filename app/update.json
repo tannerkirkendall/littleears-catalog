@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "1.15.0",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.0/little-ears.apk",
-  "sha256": "8508f0585f31924775d08ea7ed13a075fb81298c0fa6b722a625c4f908918440",
+  "versionCode": 42,
+  "versionName": "1.15.1",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.1/little-ears.apk",
+  "sha256": "a58a3707c563f4325d55b98d36e5ed5241083e096d8f1b30fae1053f2aa645b8",
   "size": 10277080,
-  "notes": "Dark mode (Light, Dark, Auto or by time of day), time zone setting, Bluetooth sign in the kiosk clock strip, and tapping the playing song opens the player."
+  "notes": "Discover shows when more songs and stories are on the way."
 }
