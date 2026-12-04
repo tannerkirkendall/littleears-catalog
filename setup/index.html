@@ -3,66 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Set up a Little Ears kiosk phone</title>
-<meta name="description" content="Turn a spare Android phone into a phone that only runs Little Ears, with one QR code.">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
-<style>
-  :root { --ground:#EEF3FF; --ink:#14224A; --soft:#4A5A85; --blue:#2459E0; --line:#DCE5FA; --white:#FFFFFF; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--ground); color: var(--ink); font: 600 17px/1.5 'Nunito', system-ui, sans-serif; }
-  main { max-width: 640px; margin: 0 auto; padding: 32px 16px 48px; display: grid; gap: 16px; }
-  h1, h2 { font-family: 'Baloo 2', system-ui, sans-serif; font-weight: 800; line-height: 1.1; margin: 0; }
-  h1 { font-size: 36px; } h2 { font-size: 24px; margin-bottom: 8px; }
-  p { margin: 0; }
-  .card { background: var(--white); border-radius: 24px; padding: 20px; }
-  .qr { display: block; width: 100%; max-width: 360px; margin: 0 auto 12px; image-rendering: pixelated; }
-  .hint, .note { color: var(--soft); font-size: 15px; }
-  .hint { text-align: center; }
-  ol { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 12px; }
-  ol li { counter-increment: s; display: grid; grid-template-columns: 32px 1fr; gap: 12px; align-items: start; }
-  ol li::before { content: counter(s); width: 28px; height: 28px; border-radius: 50%; background: var(--blue); color: var(--white);
-                  font-weight: 800; font-size: 15px; display: grid; place-items: center; margin-top: 1px; }
-  code { display: block; font: 14px/1.4 ui-monospace, Menlo, monospace; background: var(--ground); border-radius: 12px; padding: 10px; overflow-wrap: anywhere; }
-  a { color: var(--blue); font-weight: 800; }
-</style>
+<title>Moved to little-ears-music.com</title>
+<link rel="canonical" href="https://little-ears-music.com/setup/">
+<meta http-equiv="refresh" content="0; url=https://little-ears-music.com/setup/">
+<style>body{margin:0;background:#EEF3FF;color:#14224A;font:600 17px/1.5 system-ui,sans-serif}main{max-width:640px;margin:0 auto;padding:32px 16px}a{color:#2459E0;font-weight:800}</style>
 </head>
-<body>
-<main>
-  <h1>Set up a Little Ears kiosk phone</h1>
-  <p>A kiosk phone runs only Little Ears: no home screen, no other apps, no settings until a grown-up opens the
-     grown-up menu. Setup takes about five minutes on a phone you can wipe.</p>
-
-  <section class="card">
-    <img class="qr" src="qr.png" alt="Little Ears setup QR code. Scan it from the phone you are setting up." width="776" height="776">
-    <p class="hint">Scan this from the phone you're setting up. It always installs the newest Little Ears.</p>
-  </section>
-
-  <section class="card">
-    <h2>Steps</h2>
-    <ol>
-      <li>Factory reset the phone (Settings › System › Reset). Everything on it is erased.</li>
-      <li>On the first "Welcome" screen, tap the same spot six times. A QR scanner opens.</li>
-      <li>Connect to Wi-Fi if it asks, then scan the code above.</li>
-      <li>The phone downloads Little Ears and finishes setup straight into the app, locked in kiosk mode.</li>
-    </ol>
-    <p class="note" style="margin-top:12px">Android 9 or newer has the scanner built in; Android 7 and 8 download one first.
-       Skip adding a Google account.</p>
-  </section>
-
-  <section class="card">
-    <h2>Undoing it</h2>
-    <p>Kiosk mode blocks factory reset. To give the phone back to normal use, open the grown-up menu, go to Settings,
-       tap <strong>Remove</strong> next to Device Owner, then reset the phone.</p>
-  </section>
-
-  <section class="card">
-    <h2>Using a computer instead</h2>
-    <p style="margin-bottom:10px">Install the <a href="https://github.com/tannerkirkendall/littleears-catalog/releases/latest/download/little-ears.apk">latest Little Ears</a>
-       on a phone with no accounts and USB debugging on, run this, then turn on Kiosk mode in the app's grown-up settings:</p>
-    <code>adb shell dpm set-device-owner dev.kidkiosk.player/.kiosk.AdminReceiver</code>
-  </section>
-
-  <p class="note">Questions or stuck? <a href="mailto:little-ears@tannerkirkendall.com?subject=Little%20Ears%20kiosk%20setup">little-ears@tannerkirkendall.com</a></p>
-</main>
-</body>
+<body><main><p>This page has moved to <a href="https://little-ears-music.com/setup/">little-ears-music.com/setup/</a>.</p></main></body>
 </html>
