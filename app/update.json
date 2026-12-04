@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "1.15.3",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.3/little-ears.apk",
-  "sha256": "42fa5aeb849e26e2e3f4c990bee256318ce0721d010b93a8f8f3a0972c1de05c",
+  "versionCode": 45,
+  "versionName": "1.15.4",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.4/little-ears.apk",
+  "sha256": "8c0cbe8159af737af9fb11d5f58959f7fb05b4a5b4f8491d8ad04c9540d7a49e",
   "size": 10293464,
-  "notes": "Pin when the app opens (on by default), and the lock button pins the app too."
+  "notes": "Support email and privacy policy now on little-ears-music.com"
 }
