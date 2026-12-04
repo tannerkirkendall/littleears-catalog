@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "version": 302,
+ "version": 303,
  "storeEnabled": true,
- "mediaBase": "https://media.tannerkirkendall.com/",
+ "mediaBase": "https://media.little-ears-music.com/",
  "bundles": [
   {
    "id": "nursery-classics",

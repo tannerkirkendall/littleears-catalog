@@ -5,7 +5,7 @@ songs and stories in them; `media/` holds the audio, the 30-second samples and t
 downloaded file against its size and SHA-256.
 
 The audio, samples and covers live in Cloudflare R2 (bucket `littleears-media`), served at
-`https://media.tannerkirkendall.com/`. This repo holds only the signed catalog. Upload credentials: `~/.littleears/r2-media.env`
+`https://media.little-ears-music.com/` (also still reachable at `media.tannerkirkendall.com`). This repo holds only the signed catalog. Upload credentials: `~/.littleears/r2-media.env`
 on the Mac (Object Read & Write on that bucket only).
 
 ## Building a catalog
