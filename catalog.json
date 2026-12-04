@@ -1,334 +1,69 @@
 {
  "schema": 2,
- "version": 201,
+ "version": 301,
  "storeEnabled": true,
- "mediaBase": "https://tannerkirkendall.github.io/littleears-catalog/media/",
+ "mediaBase": "https://media.tannerkirkendall.com/",
  "bundles": [
   {
-   "id": "hello-little-ears",
+   "id": "nursery-classics",
    "productId": null,
-   "title": "Hello, Little Ears",
+   "title": "Nursery Classics",
    "ages": "0–5",
-   "cover": "covers/hello.jpg",
-   "description": "Three cheerful songs and a short story to say hello. Free for everyone.",
+   "cover": "covers/nursery-classics.jpg",
+   "description": "Sing along with Twinkle, Twinkle, Little Star, The Itsy Bitsy Spider and Humpty Learns to Try, then settle in for The Three Little Pigs. Free for everyone.",
    "items": [
-    "hello-songs",
-    "bunny-hello"
-   ]
-  },
-  {
-   "id": "sleepy-moon-songs",
-   "productId": "bundle_sleepy_moon_songs",
-   "title": "Sleepy Moon Songs",
-   "ages": "0–4",
-   "cover": "covers/moon.jpg",
-   "description": "Five slow, soft lullabies for winding down at the end of the day.",
-   "items": [
-    "sleepy-moon-songs"
-   ]
-  },
-  {
-   "id": "bedtime-stories-1",
-   "productId": "bundle_bedtime_stories_1",
-   "title": "Bedtime Stories, Volume 1",
-   "ages": "3–6",
-   "cover": "covers/bed.jpg",
-   "description": "Four calm stories for bedtime: a lighthouse cat, a lost mitten, a sleepy train and a counting owl. Each one ends softly.",
-   "items": [
-    "lighthouse-cat",
-    "mitten",
-    "sleepytown",
-    "owl-stars"
-   ]
-  },
-  {
-   "id": "wiggle-and-dance",
-   "productId": "bundle_wiggle_and_dance",
-   "title": "Wiggle and Dance",
-   "ages": "2–6",
-   "cover": "covers/dance.jpg",
-   "description": "Five bouncy tunes for hopping, shaking and freezing in place.",
-   "items": [
-    "wiggle-and-dance"
-   ]
-  },
-  {
-   "id": "car-trip-stories",
-   "productId": "bundle_car_trip_stories",
-   "title": "Car Trip Stories",
-   "ages": "4–7",
-   "cover": "covers/car.jpg",
-   "description": "Stories for the road: a humming highway in three parts, and two bears who keep asking if they're there yet.",
-   "items": [
-    "road-hummed",
-    "where-bear"
+    "nursery-classics",
+    "three-little-pigs"
    ]
   }
  ],
  "items": [
   {
-   "id": "hello-songs",
+   "id": "nursery-classics",
    "kind": "music",
-   "title": "Hello Songs",
-   "credits": "Sample content for testing.",
+   "title": "Nursery Classics",
    "tracks": [
     {
-     "title": "Good Morning Sun",
-     "size": 716092,
-     "sha256": "c5660d894041bb4cdf293d6ad903e3f7fa58933b1f644111c87052088dd2f0c9",
-     "seconds": 60,
-     "path": "hello-songs/01 Good Morning Sun.mp3",
-     "sample": "samples/hello-songs/01 Good Morning Sun.mp3"
+     "title": "Twinkle, Twinkle, Little Star",
+     "size": 3601912,
+     "sha256": "66c6b9c6c47dc131a51d96e4c5f86a397c774eb763845d8e27f0c22bb9d53b87",
+     "seconds": 150,
+     "path": "nursery-classics/01 Twinkle, Twinkle, Little Star.mp3",
+     "sample": "samples/nursery-classics/01 Twinkle, Twinkle, Little Star.mp3"
     },
     {
-     "title": "Clap Clap Hello",
-     "size": 664995,
-     "sha256": "08e268d76c1a12a3d68e89bb4105d58f74d0e180b1ade712faa4a9347f7a42c4",
-     "seconds": 55,
-     "path": "hello-songs/02 Clap Clap Hello.mp3",
-     "sample": "samples/hello-songs/02 Clap Clap Hello.mp3"
+     "title": "The Itsy Bitsy Spider",
+     "size": 2161826,
+     "sha256": "fa80393e32530b5fdad560d67128778be6c7a98ca2b2e746d9d9babe6027ee05",
+     "seconds": 90,
+     "path": "nursery-classics/02 The Itsy Bitsy Spider.mp3",
+     "sample": "samples/nursery-classics/02 The Itsy Bitsy Spider.mp3"
     },
     {
-     "title": "Wave Bye-Bye",
-     "size": 744927,
-     "sha256": "a4eccd22a5657d5efee931894d73e7647c50bfe48f4496bd2bd50f086cbd7724",
-     "seconds": 62,
-     "path": "hello-songs/03 Wave Bye-Bye.mp3",
-     "sample": "samples/hello-songs/03 Wave Bye-Bye.mp3"
+     "title": "Humpty Learns to Try",
+     "size": 3601903,
+     "sha256": "00e7f8b4202d6cfdd9e8483f8e1665d0e5a6c4134e92f42993676d5c9ef9b1c9",
+     "seconds": 150,
+     "path": "nursery-classics/03 Humpty Learns to Try.mp3",
+     "sample": "samples/nursery-classics/03 Humpty Learns to Try.mp3"
     }
    ]
   },
   {
-   "id": "bunny-hello",
+   "id": "three-little-pigs",
    "kind": "story",
-   "title": "Bunny's Big Hello",
-   "credits": "Sample content for testing.",
+   "title": "The Three Little Pigs",
    "tracks": [
     {
-     "title": "Bunny's Big Hello",
-     "size": 400556,
-     "sha256": "deca513797ce4bd5a4fa33d93c3ec0d6c434026a59fc53af5c68ca7127388fc0",
-     "seconds": 50,
-     "path": "bunny-hello/01 Bunny's Big Hello.mp3",
-     "sample": "samples/bunny-hello/01 Bunny's Big Hello.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sleepy-moon-songs",
-   "kind": "music",
-   "title": "Sleepy Moon Songs",
-   "credits": "Sample content for testing.",
-   "tracks": [
-    {
-     "title": "Hush, Little Star",
-     "size": 679423,
-     "sha256": "4b152358ed5a404298ddb61c3269040e37802ab023a51f8dd8d9aa0fd795df50",
-     "seconds": 57,
-     "path": "sleepy-moon-songs/01 Hush, Little Star.mp3",
-     "sample": "samples/sleepy-moon-songs/01 Hush, Little Star.mp3"
-    },
-    {
-     "title": "Blanket Boat",
-     "size": 642115,
-     "sha256": "5c0f932cc4dfa5c7b734901553ec247b4cc8e1dd69866fd87b860ab80833ab82",
-     "seconds": 53,
-     "path": "sleepy-moon-songs/02 Blanket Boat.mp3",
-     "sample": "samples/sleepy-moon-songs/02 Blanket Boat.mp3"
-    },
-    {
-     "title": "Moon on the Window",
-     "size": 699799,
-     "sha256": "b8c7e9f028e3b4a966ac3965f6406eb72aa7847571c75e3eef3adf79e60ecfb1",
-     "seconds": 58,
-     "path": "sleepy-moon-songs/03 Moon on the Window.mp3",
-     "sample": "samples/sleepy-moon-songs/03 Moon on the Window.mp3"
-    },
-    {
-     "title": "Slow Clouds",
-     "size": 660295,
-     "sha256": "3d2a9a25a14aa7723b31f5bffec5f798feff98b7bd2ae0975924cb75bc338d8d",
-     "seconds": 55,
-     "path": "sleepy-moon-songs/04 Slow Clouds.mp3",
-     "sample": "samples/sleepy-moon-songs/04 Slow Clouds.mp3"
-    },
-    {
-     "title": "Goodnight Toes",
-     "size": 721738,
-     "sha256": "9d7d225fea5c7aa72a864790ee2539bf7f2a15ce5964c37a4c05f57f0c30477e",
-     "seconds": 60,
-     "path": "sleepy-moon-songs/05 Goodnight Toes.mp3",
-     "sample": "samples/sleepy-moon-songs/05 Goodnight Toes.mp3"
-    }
-   ]
-  },
-  {
-   "id": "lighthouse-cat",
-   "kind": "story",
-   "title": "The Lighthouse Cat",
-   "credits": "Sample content for testing.",
-   "tracks": [
-    {
-     "title": "The Lighthouse Cat",
-     "size": 461163,
-     "sha256": "17caad6eaa0ae636bdf6115ddfab41c649e9c6c2a406ffab050c7528eabacad3",
-     "seconds": 58,
-     "path": "lighthouse-cat/01 The Lighthouse Cat.mp3",
-     "sample": "samples/lighthouse-cat/01 The Lighthouse Cat.mp3"
-    }
-   ]
-  },
-  {
-   "id": "mitten",
-   "kind": "story",
-   "title": "Mitten Finds Its Way",
-   "credits": "Sample content for testing.",
-   "tracks": [
-    {
-     "title": "Lost in the Snow",
-     "size": 353953,
-     "sha256": "d4d4280ceb28a11f90607f962ec4209e28b2d5a921b34ae44162eabe67dec344",
-     "seconds": 44,
-     "path": "mitten/01 Lost in the Snow.mp3",
-     "sample": "samples/mitten/01 Lost in the Snow.mp3"
-    },
-    {
-     "title": "Home Again",
-     "size": 379025,
-     "sha256": "298d1fd749943df5c1c596db220846cd6611e4ba3d5876a31c7fff458dc2d493",
-     "seconds": 47,
-     "path": "mitten/02 Home Again.mp3",
-     "sample": "samples/mitten/02 Home Again.mp3"
-    }
-   ]
-  },
-  {
-   "id": "sleepytown",
-   "kind": "story",
-   "title": "The Last Train to Sleepytown",
-   "credits": "Sample content for testing.",
-   "tracks": [
-    {
-     "title": "The Last Train to Sleepytown",
-     "size": 426699,
-     "sha256": "5a24215d8c5bbfc68df06cf0cd561b10f98a83e642d0cd9935d8c4b6c70b44a6",
-     "seconds": 53,
-     "path": "sleepytown/01 The Last Train to Sleepytown.mp3",
-     "sample": "samples/sleepytown/01 The Last Train to Sleepytown.mp3"
-    }
-   ]
-  },
-  {
-   "id": "owl-stars",
-   "kind": "story",
-   "title": "Owl Counts the Stars",
-   "credits": "Sample content for testing.",
-   "tracks": [
-    {
-     "title": "Owl Counts the Stars",
-     "size": 458238,
-     "sha256": "52c3f53062f4b329204f886951892e221d14d222ed8879c374653f4c4c19c009",
-     "seconds": 57,
-     "path": "owl-stars/01 Owl Counts the Stars.mp3",
-     "sample": "samples/owl-stars/01 Owl Counts the Stars.mp3"
-    }
-   ]
-  },
-  {
-   "id": "wiggle-and-dance",
-   "kind": "music",
-   "title": "Wiggle and Dance",
-   "credits": "Sample content for testing.",
-   "tracks": [
-    {
-     "title": "Hop Hop Hop",
-     "size": 601048,
-     "sha256": "30d3d57d51958f0a92a465c65d0580280a37101b68fb518c0b359c2d9ebe979e",
-     "seconds": 50,
-     "path": "wiggle-and-dance/01 Hop Hop Hop.mp3",
-     "sample": "samples/wiggle-and-dance/01 Hop Hop Hop.mp3"
-    },
-    {
-     "title": "Shaky Shaky",
-     "size": 573463,
-     "sha256": "94482bbcc3ebb841a407caef58eff7307268b35bf679c637bd5b04ba6826675a",
-     "seconds": 48,
-     "path": "wiggle-and-dance/02 Shaky Shaky.mp3",
-     "sample": "samples/wiggle-and-dance/02 Shaky Shaky.mp3"
-    },
-    {
-     "title": "Tiptoe March",
-     "size": 642114,
-     "sha256": "d46716b53977c54a2ecf5681d8979c36b4961ab243bc33784fa6e1cd06f24fa3",
-     "seconds": 53,
-     "path": "wiggle-and-dance/03 Tiptoe March.mp3",
-     "sample": "samples/wiggle-and-dance/03 Tiptoe March.mp3"
-    },
-    {
-     "title": "Spin Around",
-     "size": 582240,
-     "sha256": "0771fe5de90914b1314579c06fd786c2a5d30087ac513bb455163e5f46a1d3b7",
-     "seconds": 48,
-     "path": "wiggle-and-dance/04 Spin Around.mp3",
-     "sample": "samples/wiggle-and-dance/04 Spin Around.mp3"
-    },
-    {
-     "title": "Freeze Dance",
-     "size": 610767,
-     "sha256": "7166ce8e15726d2501553dd35c53a148624568c830ce566b4ec9251a54fd4b06",
-     "seconds": 51,
-     "path": "wiggle-and-dance/05 Freeze Dance.mp3",
-     "sample": "samples/wiggle-and-dance/05 Freeze Dance.mp3"
-    }
-   ]
-  },
-  {
-   "id": "road-hummed",
-   "kind": "story",
-   "title": "The Road That Hummed",
-   "credits": "Sample content for testing.",
-   "tracks": [
-    {
-     "title": "The Humming Road",
-     "size": 188862,
-     "sha256": "cbafd00fff12768bc5e4017d80c377c2b56f1d81f3ec44ef533cce52de5ab19a",
-     "seconds": 23,
-     "path": "road-hummed/01 The Humming Road.mp3",
-     "sample": "samples/road-hummed/01 The Humming Road.mp3"
-    },
-    {
-     "title": "Things Out the Window",
-     "size": 220841,
-     "sha256": "9585a4acf79c00b28e2998102ede705aa664840d0682912e16e6d035ad1554b7",
-     "seconds": 28,
-     "path": "road-hummed/02 Things Out the Window.mp3",
-     "sample": "samples/road-hummed/02 Things Out the Window.mp3"
-    },
-    {
-     "title": "Grandma's Gate",
-     "size": 179456,
-     "sha256": "0a01439e526c7566f6ae5b22a1f95be7c389d9f17c214c57f6b426e9840e0f1a",
-     "seconds": 22,
-     "path": "road-hummed/03 Grandma's Gate.mp3",
-     "sample": "samples/road-hummed/03 Grandma's Gate.mp3"
-    }
-   ]
-  },
-  {
-   "id": "where-bear",
-   "kind": "story",
-   "title": "Are We There Yet, Bear",
-   "credits": "Sample content for testing.",
-   "tracks": [
-    {
-     "title": "Are We There Yet, Bear",
-     "size": 408715,
-     "sha256": "40a562e59ee733124ec140d3a168a3fca5d665f7b1335135694b2344b3331074",
-     "seconds": 51,
-     "path": "where-bear/01 Are We There Yet, Bear.mp3",
-     "sample": "samples/where-bear/01 Are We There Yet, Bear.mp3"
+     "title": "The Three Little Pigs",
+     "size": 5578020,
+     "sha256": "68a9deb96144a9e86741e9512c8ede072bd2ccf48c3196a011ffc14aae5aee8e",
+     "seconds": 232,
+     "path": "three-little-pigs/01 The Three Little Pigs.mp3",
+     "sample": "samples/three-little-pigs/01 The Three Little Pigs.mp3"
     }
    ]
   }
- ]
+ ],
+ "note": "More songs and stories are coming soon."
 }

@@ -4,12 +4,13 @@ The Little Ears shop: `catalog.json` (schema 2) lists the bundles (free, or a Go
 songs and stories in them; `media/` holds the audio, the 30-second samples and the covers. The app checks every
 downloaded file against its size and SHA-256.
 
-**Right now this is a mock shop for testing** (original placeholder songs and stories, made by
-`tools/sample-store/make_sample_store.py` in the app repo). Replace it with the real bundles before launch.
+The audio, samples and covers live in Cloudflare R2 (bucket `littleears-media`), served at
+`https://media.tannerkirkendall.com/`. This repo holds only the signed catalog. Upload credentials: `~/.littleears/r2-media.env`
+on the Mac (Object Read & Write on that bucket only).
 
 ## Building a catalog
 In the app repo: `tools/build_catalog.py spec.json MEDIA_DIR catalog.json` (one folder per title; fills in size,
-SHA-256 and length, cuts the samples). Then copy `catalog.json` here and the media into `media/`.
+SHA-256 and length, cuts the samples). Upload the media folder to R2 (same paths), check each file at the public address, then copy `catalog.json` here.
 
 ## Publishing
     tools/sign.sh          # signs catalog.json -> catalog.json.sig with ~/.littleears/catalog-signing-key.pem
