@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "1.14.1",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.14.1/little-ears.apk",
-  "sha256": "d23f90ec43823a8d93ee243b74b0cd88b9581e4b62eb45df8d61a6bd0ca4ddff",
-  "size": 10260696,
-  "notes": "Little Ears shop fixes: downloads with unusual file names, and titles shown with their real punctuation."
+  "versionCode": 40,
+  "versionName": "1.14.2",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.14.2/little-ears.apk",
+  "sha256": "75f8290d067b9a7ac8dc5aa8cda2061cce2e9c7ac2202025476a59ffacea4166",
+  "size": 10260700,
+  "notes": "Discover: a check for bundles on this phone, and Remove in the bundle sheet."
 }
