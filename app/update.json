@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "1.15.7",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.7/little-ears.apk",
-  "sha256": "2f9ca2a8599ab08354c20f0b9fcf10d8ebc4e9165a3d7fcf5b12091c841f3bdc",
+  "versionCode": 49,
+  "versionName": "1.15.8",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.8/little-ears.apk",
+  "sha256": "6ef856edf443911a0c9cc847469330396fdcf201472030a9b62a809e15e212b1",
   "size": 2835815,
-  "notes": "Mix up and Again stay on screen on phones with a larger display size."
+  "notes": "Albums with song pictures now show each song's picture in the song list."
 }
