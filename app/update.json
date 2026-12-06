@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "1.15.6",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.6/little-ears.apk",
-  "sha256": "eebd1318226d7e10d849fe786f5c38ab6f2c2eac6ec304a0e9e11d891e2c30ec",
+  "versionCode": 48,
+  "versionName": "1.15.7",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.7/little-ears.apk",
+  "sha256": "2f9ca2a8599ab08354c20f0b9fcf10d8ebc4e9165a3d7fcf5b12091c841f3bdc",
   "size": 2835815,
-  "notes": "Smaller download (about 3 MB) and ready for Android 16."
+  "notes": "Mix up and Again stay on screen on phones with a larger display size."
 }
