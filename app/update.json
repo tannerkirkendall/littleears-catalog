@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "1.15.9",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.9/little-ears.apk",
-  "sha256": "94e632e3d8b3f2e5414957cda36c29cb919afefaeb405dace2b3d77d7789c6d1",
-  "size": 2852199,
-  "notes": "New on the Music page: All songs, mixed up plays every song from every album in a random order."
+  "versionCode": 51,
+  "versionName": "1.15.10",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.15.10/little-ears.apk",
+  "sha256": "6700893cfaba28f6f48d5b4774c6e48742acb33ea0f575c8cb72e0aecdc2fa74",
+  "size": 2852203,
+  "notes": "Loudest volume can now be set separately for the speaker, headphones and each Bluetooth device."
 }
