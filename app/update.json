@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "1.16.0",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.16.0/little-ears.apk",
-  "sha256": "0ea9c5af95235cb31079e9b84d1afad5d673891113e976055e7649532cefbc3b",
-  "size": 4598558,
-  "notes": "Little Ears Plus, free while we're testing it: control your kids' phones from your own phone. Loudest volume for the speaker, headphones and each Bluetooth device."
+  "versionCode": 53,
+  "versionName": "1.16.1",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.16.1/little-ears.apk",
+  "sha256": "b36980220cbcda2101dd467eb632ae2d4c879ce8b3a86097eb462d634401ee92",
+  "size": 4597714,
+  "notes": "Kids' phones: connect a kid's phone in one tap; the code shows straight away and renews by itself."
 }
