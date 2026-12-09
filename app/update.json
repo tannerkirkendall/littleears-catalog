@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "1.16.1",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.16.1/little-ears.apk",
-  "sha256": "b36980220cbcda2101dd467eb632ae2d4c879ce8b3a86097eb462d634401ee92",
+  "versionCode": 54,
+  "versionName": "1.16.2",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.16.2/little-ears.apk",
+  "sha256": "f2820dadf153ccbab2f3285fca24ef711802bfc574219263b28303d567c64361",
   "size": 4597714,
-  "notes": "Kids' phones: connect a kid's phone in one tap; the code shows straight away and renews by itself."
+  "notes": "Plus: a volume slider for the kid's phone, a Phones tab in the grown-up menu, and a settings gear in the phone switcher."
 }
