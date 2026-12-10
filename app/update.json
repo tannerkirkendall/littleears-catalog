@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "1.17.0",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.17.0/little-ears.apk",
-  "sha256": "f635f7bc49ae7f9da7e18941362cc46b647270f4e02d45a2cacb58a325417e2e",
-  "size": 4663274,
-  "notes": "Little Ears Plus: manage a kid's phone library from yours. Hide, remove or add albums and stories, browse and download from the kid phone's own Jellyfin, and send albums or files from your phone."
+  "versionCode": 56,
+  "versionName": "1.17.1",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.17.1/little-ears.apk",
+  "sha256": "49fb40da3081c36d1498c8667e35b602ca0381f4e47f27e799dffc5557bad65a",
+  "size": 4679654,
+  "notes": "Plus: says when a kid's phone needs updating before its library can be managed; wording fix"
 }
