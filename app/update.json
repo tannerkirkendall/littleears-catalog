@@ -1,8 +1,9 @@
 {
-  "versionCode": 56,
-  "versionName": "1.17.1",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.17.1/little-ears.apk",
-  "sha256": "49fb40da3081c36d1498c8667e35b602ca0381f4e47f27e799dffc5557bad65a",
-  "size": 4679654,
-  "notes": "Plus: says when a kid's phone needs updating before its library can be managed; wording fix"
+  "type": "update",
+  "versionCode": 57,
+  "versionName": "1.18.0",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.18.0/little-ears.apk",
+  "sha256": "8cd346c4a9e2f513d2bafaf05f42d7be31ee4d7893433f50597cc2afce7fc147",
+  "size": 4696042,
+  "notes": "Safer and faster: stronger PIN protection, quicker library scans and downloads, and Little Ears Plus fixes."
 }
