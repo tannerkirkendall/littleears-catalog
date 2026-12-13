@@ -1,9 +1,9 @@
 {
   "type": "update",
-  "versionCode": 57,
-  "versionName": "1.18.0",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.18.0/little-ears.apk",
-  "sha256": "8cd346c4a9e2f513d2bafaf05f42d7be31ee4d7893433f50597cc2afce7fc147",
-  "size": 4696042,
-  "notes": "Safer and faster: stronger PIN protection, quicker library scans and downloads, and Little Ears Plus fixes."
+  "versionCode": 67,
+  "versionName": "1.19.0",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.19.0/little-ears.apk",
+  "sha256": "1cf3191410f33fa2e4054edfab4cb6a8f039cc9256b42684a78f6d7189622605",
+  "size": 4810758,
+  "notes": "New: Pictures. Turn it on in Settings \u203a Kid mode, then add photos in Grown-ups \u203a Library \u203a Pictures. Little Ears Plus: a Phones tab, one page for everything on a kid's phone, and their pictures right on your phone."
 }
