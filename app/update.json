@@ -1,9 +1,9 @@
 {
   "type": "update",
-  "versionCode": 67,
-  "versionName": "1.19.0",
-  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.19.0/little-ears.apk",
-  "sha256": "1cf3191410f33fa2e4054edfab4cb6a8f039cc9256b42684a78f6d7189622605",
-  "size": 4810758,
-  "notes": "New: Pictures. Turn it on in Settings \u203a Kid mode, then add photos in Grown-ups \u203a Library \u203a Pictures. Little Ears Plus: a Phones tab, one page for everything on a kid's phone, and their pictures right on your phone."
+  "versionCode": 69,
+  "versionName": "1.19.1",
+  "apk": "https://github.com/tannerkirkendall/littleears-catalog/releases/download/app-v1.19.1/little-ears.apk",
+  "sha256": "0d6d3632f9f205c70f002a48b9aa9b666ab9969ca2c7fa527ad5b533e5b5727e",
+  "size": 4810754,
+  "notes": "Fixes audiobooks from newer Jellyfin servers showing every chapter as its own book."
 }
